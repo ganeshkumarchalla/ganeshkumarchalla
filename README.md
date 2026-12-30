@@ -81,7 +81,7 @@ A step-by-step **Python & DSA** coding platform built as an accessible alternati
 - **Core:** Python, Data Structures & Algorithms, OOP
 - **Deployment & Backend:** Vercel (SSL & Firewall), Supabase, Docker
 - **Security & Analytics:** OWASP ZAP, Google Analytics 4 (GA4)
-- **Design & Media:** Apple UI-inspired SVG badges, Canva, Stitch
+- **Design & Media:** Frosted-glass SVG badges, Canva, Stitch
 
 ## Connect
 - **Live Platform:** [www.pirank.online](https://www.pirank.online)
