@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="100%" height="260">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <filter id="s3d2" x="-10%" y="-10%" width="130%" height="140%">
+      <feDropShadow dx="10" dy="14" stdDeviation="10" flood-color="#000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="260" rx="18" fill="url(#bg3)"/>
+  <text x="48" y="44" fill="#a78bfa" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">3D WALKTHROUGH · HACKATHONS &amp; ENGINEERING PROJECTS</text>
+  <!-- Card 1: YUKTHI 2026 -->
+  <g filter="url(#s3d2)" transform="translate(45, 70)">
+    <polygon points="10,0 355,0 345,152 0,152" fill="#1e293b" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="22" y="34" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">OCT 2026 · MOHAN BABU UNIVERSITY</text>
+    <text x="22" y="64" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">YUKTHI 2026 · Q-Power!</text>
+    <text x="22" y="94" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="13">Team Leader · Runner-Up with QORE</text>
+    <text x="22" y="114" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="13">Browser quantum circuit workspace.</text>
+    <text x="22" y="138" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Qiskit · Q# · OpenQASM</text>
+  </g>
+  <!-- Card 2: Devpost Bengaluru 4.0 -->
+  <g filter="url(#s3d2)" transform="translate(425, 70)">
+    <polygon points="10,0 355,0 345,152 0,152" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="22" y="34" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">DEC 2026 · MICROSOFT OFFICE BENGALURU</text>
+    <text x="22" y="64" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">Devpost 4.0 · Phishers</text>
+    <text x="22" y="94" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="13">8-hour in-person AI hackathon sprint.</text>
+    <text x="22" y="114" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="13">Scoped, prototyped &amp; pitched live.</text>
+    <text x="22" y="138" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">AI Prototyping · Rapid Shipping</text>
+  </g>
+  <!-- Card 3: CampusMeal -->
+  <g filter="url(#s3d2)" transform="translate(805, 70)">
+    <polygon points="10,0 355,0 345,152 0,152" fill="#1e293b" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="22" y="34" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">ZERO-TRUST AUTOMATION</text>
+    <text x="22" y="64" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">CampusMeal</text>
+    <text x="22" y="94" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="13">Hostel meal-booking automation with</text>
+    <text x="22" y="114" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="13">AES-256-GCM + RSA-OAEP &amp; RLS.</text>
+    <text x="22" y="138" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">FastAPI · Python · PostgreSQL</text>
+  </g>
+</svg>
