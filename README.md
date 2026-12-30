@@ -1,105 +1,27 @@
-<div align="center">
+# Hi, I'm Challa Ganesh Kumar
 
-  <!-- Header Banner -->
-  <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0052D4,50:4364F7,100:6FB1FC&height=180&section=header&text=Challa%20Ganesh%20Kumar&fontSize=42&fontFamily=JetBrains+Mono&fontColor=FFFFFF" alt="Header" />
-</div>
+First-year student at **Mohan Babu University** (Tirupati) building free, paywall-free learning tools and shipping fast in hackathons.
 
-  <!-- Typing SVG Intro -->
-  <a href="https://github.com/ganeshkumarchalla">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=First-Year+CSE+(AI+%26+ML)+Undergrad;Python+Learner;Building+with+Logic+and+Curiosity" alt="Typing Intro" />
-  </a>
+## Featured Project: [Pirank.online](https://www.pirank.online)
+A step-by-step **Python & DSA** coding platform built as an accessible alternative to subscription-gated prep platforms.
 
-  <p align="center">
-    <a href="https://www.linkedin.com/in/ganeshkumarchalla"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://www.instagram.com/ganeshkumar.x"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  </p>
+- **Traction:** 1,000+ active users and 13,000+ GA4 events within 10 days of launch (December 2026)
+- **Features:** Guest Mode (zero login friction), structured DSA track, coding duels, mock exams, daily streak tracking, frosted-glass SVG achievement badges, and a Python-only DSA study guide
+- **Ops & Security:** Deployed on Vercel with SSL and firewall rules; self-audited via white-box and black-box checks using **OWASP ZAP** in Docker
+- **Analytics:** Custom GA4 event tracking (`sign_up`, `mock_exam_completed`, `duel_started`)
 
-</div>
+## Hackathons & Leadership
+- **Devpost India Bengaluru 4.0** (Dec 2026) — Team *Phishers* | 8-hour in-person AI hackathon at Microsoft Office Bengaluru
+- **YUKTHI 2026** (Oct 2026) — Team Leader, *Q-Power!* | Mohan Babu University, Tirupati
 
----
+## Stack & Tools
+- **Core:** Python, Data Structures & Algorithms, OOP
+- **Deployment & Backend:** Vercel (SSL & Firewall), Supabase, Docker
+- **Security & Analytics:** OWASP ZAP, Google Analytics 4 (GA4)
+- **Design & Media:** Apple UI-inspired SVG badges, Canva, Stitch
 
-### 👨‍💻 About Me
-
-- 🎓 **Education:** 1st Year B.Tech in **Computer Science & Engineering (AI & ML)** at **Mohan Babu University**.
-- 🐍 **Focus:** Mastering **Python** fundamentals, data structures, and algorithmic logic.
-- 🚀 **Learning Journey:** Currently working through **Harvard CS50P** & **Angela Yu's 100 Days of Code (Python)**.
-- 🎯 **Goals:** Exploring Machine Learning foundations, data manipulation libraries (NumPy, Pandas), and automation.
-- 💡 **Interests:** Artificial Intelligence, Machine Learning, Automation, and Problem Solving.
-
----
-
-### 🛠️ Tech Stack & Tools
-
-#### 💻 Programming Languages
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" height="28" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" height="28" />
-</p>
-
-#### 🧰 Tools & Environments
-<p>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="VS Code" height="28" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" height="28" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" height="28" />
-</p>
-
-#### 📚 Currently Exploring
-<p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" height="28" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" height="28" />
-</p>
-
----
-
-### 🐍 Practiced Python Projects
-
-| Project | Description | Learnings | Source |
-| :--- | :--- | :--- | :--- |
-| 🎵 **Band Name Generator** | Generates a fun band name using city and pet name | Variables, input(), concatenation | [`bandnamegenerator_1`](https://github.com/ganeshkumarchalla/Python-Projects/blob/main/projects/bandnamegenerator_1/main.py) |
-| 👋 **First Python Program** | Basic greeting program that welcomes the user by name | print(), input(), f-strings | [`firstpythonprogram`](https://github.com/ganeshkumarchalla/Python-Projects/blob/main/projects/firstpythonprogram/main.py) |
-| 🎢 **Roller Coaster** | Checks height and age to determine ticket price and photo option | if/elif/else, nested conditions | [`rollercoster.py`](https://github.com/ganeshkumarchalla/Python-Projects/blob/main/projects/Rollercoster/rollercoster.py) |
-| 🍕 **Pizza Delivery** | Calculates the total cost of a pizza order with add-ons | Conditions, bill calculation | [`pizzadelivery.py`](https://github.com/ganeshkumarchalla/Python-Projects/blob/main/projects/pizzadelivery/pizzadelivery.py) |
-| 💵 **Tip Calculator** | Computes tip amount and split bill among friends | Arithmetic, division, formatting outputs | [`tip.py`](https://github.com/ganeshkumarchalla/Python-Projects/blob/main/projects/Tip-Calculator/tip.py) |
-
----
-
-### 📊 GitHub Activity & Analytics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ganeshkumarchalla&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ganeshkumarchalla&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" width="48%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=ganeshkumarchalla&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" width="97%" />
-</div>
-<!-- Monthly Green Dots Contribution Grid -->
-<div align="center">
-  <img src="https://ghchart.rshah.org/39d353/ganeshkumarchalla" alt="Ganesh's GitHub Green Dots Activity Calendar" width="100%" />
-</div>
-
----
-
-### 💬 Let's Connect!
-
-<p align="center">
-  Whether you want to discuss AI trends, Python mini-projects, or collaborate, feel free to reach out!
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/ganeshkumarchalla">
-    <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/ganeshkumar.x">
-    <img src="https://img.shields.io/badge/-Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" />
-  </a>
-</p>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,14,24&height=100&section=footer" width="100%"/>
-</div>
+## Connect
+- **Live Platform:** [www.pirank.online](https://www.pirank.online)
+- **Email:** Pirank.online@gmail.com
+- **X:** [@pirankonline](https://x.com/pirankonline)
+- **Instagram:** [@pirank.online](https://instagram.com/pirank.online)
