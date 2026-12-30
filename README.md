@@ -19,7 +19,7 @@ First-year student at **Mohan Babu University** (Tirupati) building free, paywal
 
 ---
 
-## 3D Walkthrough: [Pirank.online](https://www.pirank.online) (`pirank-online` Public Showcase)
+## Walkthrough: [Pirank.online](https://www.pirank.online) (`pirank-online` Public Showcase)
 
 A step-by-step **Python & DSA** coding platform built as an accessible alternative to subscription-gated prep platforms.
 
@@ -52,7 +52,7 @@ A step-by-step **Python & DSA** coding platform built as an accessible alternati
 
 ---
 
-## 3D Walkthrough: Hackathons, YUKTHI 2026 & Engineering Builds
+## Walkthrough: Hackathons, YUKTHI 2026 & Engineering Builds
 
 <p align="center">
   <img src="./assets/3d-hackathons.svg" alt="3D Walkthrough of Hackathons and Projects" width="100%" />
