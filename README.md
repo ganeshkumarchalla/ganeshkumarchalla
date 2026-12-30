@@ -27,7 +27,7 @@ A free, paywall-free **Python & DSA** coding platform built as an accessible alt
 
 ## Hackathons & Engineering
 
-- **Devpost India Bengaluru 4.0** (Dec 2026) — Team *Phishers*, 8-hour in-person AI hackathon at Microsoft Office Bengaluru.
+- **Devpost India Bengaluru 4.0** (Coming Soon) — Team *Phishers*, 8-hour in-person AI hackathon at Microsoft Office Bengaluru.
 - **YUKTHI 2026** (Oct 2026) — Team Leader, *Q-Power!* at Mohan Babu University, Tirupati. Runner-up presenting [QORE](https://github.com/ganeshkumarchalla/Qore), a browser-based quantum circuit workspace.
 - **CampusMeal** ([mealbookingautomator](https://github.com/ganeshkumarchalla/mealbookingautomator)) — Time-based hostel meal-booking automation with FastAPI, Python, AES-256-GCM + RSA-OAEP, and PostgreSQL RLS.
 
