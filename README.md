@@ -43,6 +43,7 @@ A free, paywall-free **Python & DSA** coding platform built as an accessible alt
 ## Stack
 
 - **Core:** Python, Data Structures & Algorithms, OOP
+- **AI & ML:** AI Engineering Foundations, Prompt Engineering, AI Tools & Rapid Prototyping, Generative AI MLOps
 - **Backend & Infra:** Vercel (SSL & Firewall), Supabase, Docker
 - **Security & Analytics:** OWASP ZAP, Google Analytics 4 (GA4)
 - **Design:** SVG badges, Canva, Stitch
